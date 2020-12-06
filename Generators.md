@@ -11,3 +11,17 @@ class ChangeColumnName < ActiveRecord::Migration
   end
 end
 ```
+
+```
+rails g migration change_phone_to_be_string_in_customers
+```
+```ruby
+  class ChangePhoneToBeStringInCustomers < ActiveRecord::Migration[5.0]
+    def change
+      change_column :table_name, :column_name, :new_type
+      #change_column :customers, :phone, :string
+    end
+  end
+```
+      
+
