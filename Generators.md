@@ -1,8 +1,11 @@
 ```
 rails g model ActiveStake address:string amount:integer --no-assets --no-test-framework --skip-helper
 rails g migration add_published_status_to_posts published_status:string --no-assets --no-test-framework --skip-helper
-rails g migration ChangeColumnName
 rails generate migration RemoveFieldNameFromTableName field_name:datatype
+```
+***
+```
+rails g migration ChangeColumnName
 ```
 ```ruby
 class ChangeColumnName < ActiveRecord::Migration
@@ -11,7 +14,7 @@ class ChangeColumnName < ActiveRecord::Migration
   end
 end
 ```
-
+***
 ```
 rails g migration change_phone_to_be_string_in_customers
 ```
@@ -23,5 +26,12 @@ rails g migration change_phone_to_be_string_in_customers
     end
   end
 ```
-      
-
+***    
+```
+$ rails g migration change_[old_table_name]_to_[new_table_name]
+```
+```ruby
+def change
+  rename_table :[old_table_name], :[new_table_name]
+end
+```
