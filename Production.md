@@ -32,6 +32,10 @@ production:
 ```
 should be the same as the *Master Username* that you can find by going *RDS dashboard > select instance > enter the instance > Configuration tab > under Availability there should be the* **Master username**
 
+### Naming
+
+be careful in `deploy.rb` that the value of `set :application, ...` should match the directory that you create in `/var/www` with deploy_user
+
 ### AWS commands
 ```
 sudo -u deploy_user -H bash -l
