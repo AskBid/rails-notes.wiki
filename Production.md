@@ -31,3 +31,8 @@ production:
   port: <%= ENV['HELLO_WORLD_DATABASE_PORT'] %>
 ```
 should be the same as the *Master Username* that you can find by going *RDS dashboard > select instance > enter the instance > Configuration tab > under Availability there should be the* **Master username**
+
+### AWS commands
+```
+sudo -u deploy_user -H bash -l
+```
