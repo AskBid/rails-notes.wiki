@@ -1,4 +1,4 @@
-following this [instruction](https://medium.com/@KerrySheldon/ec2-exercise-1-6-deploy-a-rails-app-to-an-ec2-instance-using-capistrano-3485238e4a4a) on how to deploy on AWS, you had problems connecting to RDS database on AWS from you local machine to create a production database.
+following this [instruction](https://medium.com/@KerrySheldon/ec2-exercise-1-6-deploy-a-rails-app-to-an-ec2-instance-using-capistrano-3485238e4a4a) [video version](https://www.youtube.com/watch?v=xpYpaRUFzTI) on how to deploy on AWS, you had problems connecting to RDS database on AWS from you local machine to create a production database.
 You solved by running first:
 ```
 rails db:prepare
