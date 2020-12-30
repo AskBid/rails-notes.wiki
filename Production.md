@@ -3,9 +3,19 @@ you followed [this tutorial](https://www.digitalocean.com/community/tutorials/ho
 In the above tutorial you got stuck when the service daemon used was an old manager not anymore in use (upstart). You are trying to figure out a way to do it with `systemd`. To get upstart back but remove systemd look [here](https://www.maketecheasier.com/re-enable-upstart-ubuntu/)
 - [1 Setting up Puma as Systemd service in Ubuntu 18](https://medium.com/@damuz91/setting-up-puma-as-a-service-in-systemd-in-ubuntu-18-9d2c1fe774e4) 
 - [2 How to start service on boot on Ubuntu 20.04](https://linuxconfig.org/how-to-start-service-on-boot-on-ubuntu-20-04)
-- [3 socket activation from puma repo itself](https://github.com/puma/puma/blob/master/docs/systemd.md)
 - [4 person has problem to use puma as service](https://stackoverflow.com/questions/38302492/how-to-get-systemd-to-restart-rails-app-with-puma)
 
+to check status of a service
+```
+$ systemctl status puma
+```
+other commands and actions used:
+```
+sudo vim /etc/systemd/system/puma.service
+sudo systemctl daemon-reload
+sudo systemctl enable puma
+sudo service puma start
+```
 
 ***
 below is a trial with capistrano on which you gave up, it could work though if you keep in mind that where you got stuck was this problem:
