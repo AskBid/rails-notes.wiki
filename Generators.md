@@ -1,5 +1,5 @@
 ```
-rails new bech32 --api --no-assets --no-test-framework --skip-helper
+rails new bech32 --api --database=postgresql --no-assets --no-test-framework --skip-helper
 rails g model ActiveStake address:string amount:integer --no-assets --no-test-framework --skip-helper
 rails g migration add_published_status_to_posts published_status:string --no-assets --no-test-framework --skip-helper
 rails generate migration RemoveFieldNameFromTableName field_name:datatype
