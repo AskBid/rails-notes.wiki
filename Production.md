@@ -1,3 +1,8 @@
+### [apache-passenger](https://github.com/AskBid/unix_notes/wiki/apache-passenger)
+
+
+----
+
 you followed [this tutorial](https://www.digitalocean.com/community/tutorials/how-to-deploy-a-rails-app-with-puma-and-nginx-on-ubuntu-14-04) after just setting up an EC2 to use git and github and just pulling the repo of your backend in you home directory, with the frontend in /var/www/html.
 
 In the above tutorial you got stuck when the service daemon used was an old manager not anymore in use (upstart). You are trying to figure out a way to do it with `systemd`. To get upstart back but remove systemd look [here](https://www.maketecheasier.com/re-enable-upstart-ubuntu/)
